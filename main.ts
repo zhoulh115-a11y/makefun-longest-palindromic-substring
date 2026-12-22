@@ -22,6 +22,7 @@ function longestPal(s: string): number {
       r = i + k - 1;
     }
   }
+  if (best === n) return best; // the whole line is already a palindrome
   // Even-length palindromes: d2[i] is the radius centred between i-1 and i.
   const d2 = new Int32Array(n);
   l = 0;
